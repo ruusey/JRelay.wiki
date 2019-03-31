@@ -1,2 +1,1 @@
-Installing and running JRelay
-### 
+* Installing and running JRelay
