@@ -1,1 +1,1 @@
-Welcome to the JRelay wiki!
+JRelay wiki, features and guides
