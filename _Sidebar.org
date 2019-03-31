@@ -1,0 +1,4 @@
+* Installing and Downloading JRelay
+Clone or download the latest JRelayXX.X.X.zip from this repository.
+* Extracting and running JRelay
+Use a zip unarchiver to extract the files from the downloaded .zip. 
